@@ -1,4 +1,4 @@
-[FAQ for installation troubleshooting](https://web.archive.org/web/20200918212452/http://www.helsinki.fi/bsg/software/BAPS/bapsfaq.shtml),PLEASE READ THIS IN CASE YOU HAVE ANY PROBLEMS WITH INSTALLATION!
+[FAQ for installation troubleshooting](https://github.com/ocbe-uio/BAPS/wiki/The-BAPS-FAQ-troubleshooting),PLEASE READ THIS IN CASE YOU HAVE ANY PROBLEMS WITH INSTALLATION!
 
 This page contains information about the software for Bayesian Analysis of Population Structure, which is currently available for Windows XP/2000/Vista/Win7, Mac OS X and Linux environments.
 
